@@ -16,7 +16,7 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
 
 3. Go to Windows Explorer -> Ubuntu:<br>
 
-        ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/1d32a679-9e2e-4355-916c-6e774110d0ea)<br>
+    ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/ffbce3eb-3f85-4d1a-96fa-927ac6bc32bd) <br>
 
     - create a directory in _home/_ or _home/[your_user]_ (it's up to you), examples: _home/projects_, _home/[your_user]/projects_, 
     - enter to that new directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
