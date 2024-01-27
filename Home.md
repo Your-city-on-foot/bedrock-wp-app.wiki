@@ -1,0 +1,33 @@
+## Welcome to the bedrock-wp-app wiki!
+Our local development environment is created with [**DDEV**](https://ddev.readthedocs.io/en/latest/) and [**Bedrock**](https://roots.io/bedrock/).
+
+
+### **Installation**:
+
+1. Follow the installation instructions from DDEV site. If you're on Windows system, you may start [here](https://ddev.readthedocs.io/en/latest/#__tabbed_1_2). You have 3 options for installing:<br>
+    a) Docker CE inside Windows WSL2,<br>
+    b) Docker Desktop for Windows,<br>
+    c) WSL2/Docker Desktop manual installation.<br>
+[Here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows) is step by step instruction for those options.
+
+2. Configure VS Code for using WSL and DDEV - in your IDE go to Extensions tab and enable those plugins:<br>
+    - WSL ([https://code.visualstudio.com/docs/remote/wsl-tutorial](https://code.visualstudio.com/docs/remote/wsl-tutorial))<br>
+    - DDEV ([https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev))<br>
+
+3. Go to Windows Explorer -> Ubuntu:<br>
+
+        ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/1d32a679-9e2e-4355-916c-6e774110d0ea)<br>
+
+    - create a directory in _home/_ or _home/[your_user]_ (it's up to you), examples: _home/projects_, _home/[your_user]/projects_, 
+    - enter to that new directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
+    - ensure that your current path starts with _://wsl.localhost/..._ - because you want to create a project on Linux part, not on Windows,
+    - clone a repo:
+    ```git clone [path_to_github_repo] butem-po-miescie```
+    - enter to your new directory: ```cd butem-po-miescie```
+    - type in ```code .``` - it should open your VS Code in a _butem-po-miescie_ directory
+    - in your IDE on a bottom left corner click a tile for opening remote WSL, choose "Otwórz folder w podsystemie WSL..." and open Terminal (marked beneath on a top right side) - you should see info that you are on branch **main**:<br>
+
+        ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/8c86d72b-84d5-4efc-86e8-707e7e12ed32)
+
+4. In Terminal type in ```ddev start``` - it should build and launch your local development and we're almost done ;)
+5. Now we need to import a database: ```ddev import-db --file=db.sql.gz```
