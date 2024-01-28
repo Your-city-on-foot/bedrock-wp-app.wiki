@@ -19,7 +19,7 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
     ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/ffbce3eb-3f85-4d1a-96fa-927ac6bc32bd) <br>
 
     - create a directory _projects_ in _home/_ or _home/[your_user]_ (it's up to you), examples: _home/projects_, _home/[your_user]/projects_, 
-    - enter to that new directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
+    - enter that new directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
     - ensure that your current path starts with _://wsl.localhost/..._ - because you want to create a project on Linux part, not on Windows,
     - clone a repo:
     ```git clone [path_to_github_repo] butem-po-miescie```
