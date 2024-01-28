@@ -39,6 +39,7 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
            WP_HOME="${DDEV_PRIMARY_URL}"
         ```
 
-4. In Terminal type in ```ddev start``` - it should build and print url path for your local development.
-5. Now we need to import a database: ```ddev import-db --file=db.sql.gz```
-6. Visit your local site.
+4. In Terminal type in ```ddev composer install```
+5. Now fire ```ddev start``` - it should build and print url path for your local development.
+6. Now we need to import a database: ```ddev import-db --file=db.sql.gz```
+7. Visit your local site.
