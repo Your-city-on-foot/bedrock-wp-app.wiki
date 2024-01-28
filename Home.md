@@ -29,5 +29,15 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
 
         ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/8c86d72b-84d5-4efc-86e8-707e7e12ed32)
 
-4. In Terminal type in ```ddev start``` - it should build and launch your local development and we're almost done ;)
+    - in a project's root find a _.env.example_ file, copy, paste and rename it to .env and adjust some variables as follows:
+        ```
+           DB_NAME='db'
+           DB_USER='db'
+           DB_PASSWORD='db'
+           DB_HOST='db'
+
+           WP_HOME="${DDEV_PRIMARY_URL}"
+        ```
+
+4. In Terminal type in ```ddev start``` - it should build and print url path for your local development.
 5. Now we need to import a database: ```ddev import-db --file=db.sql.gz```
