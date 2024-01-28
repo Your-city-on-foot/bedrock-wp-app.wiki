@@ -41,3 +41,4 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
 
 4. In Terminal type in ```ddev start``` - it should build and print url path for your local development.
 5. Now we need to import a database: ```ddev import-db --file=db.sql.gz```
+6. Visit your local site.
