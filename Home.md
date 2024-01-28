@@ -22,9 +22,9 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
     - enter that new directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
     - ensure that your current path starts with _://wsl.localhost/..._ - because you want to create a project on Linux part, not on Windows,
     - clone a repo:
-    ```git clone [path_to_github_repo] butem-po-miescie```
-    - enter to your new directory: ```cd butem-po-miescie```
-    - type in ```code .``` - it should open your VS Code in a _butem-po-miescie_ directory
+    ```git clone [path_to_github_repo] bedrock-wp-app```
+    - enter to your new directory: ```cd bedrock-wp-app```
+    - type in ```code .``` - it should open your VS Code in a _bedrock-wp-app_ directory
     - in your IDE on a bottom left corner click a tile for opening remote WSL, choose "Otwórz folder w podsystemie WSL..." and open Terminal (marked beneath on a top right side) - you should see info that you are on branch **main**:<br>
 
         ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/8c86d72b-84d5-4efc-86e8-707e7e12ed32)
