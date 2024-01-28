@@ -40,8 +40,8 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
         ```
 
 4. In Terminal type in ```ddev composer install```
-5. Install LTS version of a nodejs (currently 20.11.0 LTS):
-    ```ddev nvm install --lts```
+5. Install LTS version of a nodejs (currently 20.11.0 LTS):<br>
+    ```ddev nvm install --lts``` <br>
     ```ddev nvm use --lts```
 6. Import a database: ```ddev import-db --src=.tarballs/db.sql.gz```
 7. Run ```ddev poweroff```
