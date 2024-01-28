@@ -40,6 +40,7 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
         ```
 
 4. In Terminal type in ```ddev composer install```
-5. Now fire ```ddev start``` - it should build and print url path for your local development.
-6. Now we need to import a database: ```ddev import-db --src=.tarballs/db.sql```
-7. Visit your local site.
+5. Import a database: ```ddev import-db --src=.tarballs/db.sql.gz```
+6. Run ```ddev poweroff```
+7. Now fire ```ddev start``` - it should build and print url path for your local development.
+8. Visit your local site.
