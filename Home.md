@@ -44,3 +44,7 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
 6. Run ```ddev poweroff```
 7. Now fire ```ddev start``` - it should build and print url path for your local development.
 8. Visit your local site.
+
+9. Last step: install LTS version of a nodejs:
+    ```ddev nvm install --lts```
+    ```ddev nvm use --lts```
