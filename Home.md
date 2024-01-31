@@ -10,7 +10,7 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
     c) WSL2/Docker Desktop manual installation.<br>
 [Here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows) is step by step instruction for those options.
 
-2. Configure VS Code for using WSL and DDEV - in your IDE go to Extensions tab and enable those plugins:<br>
+2. Configure [VS Code](https://code.visualstudio.com/) for using WSL and DDEV - in your IDE go to Extensions tab and enable those plugins:<br>
     - WSL ([https://code.visualstudio.com/docs/remote/wsl-tutorial](https://code.visualstudio.com/docs/remote/wsl-tutorial))<br>
     - DDEV ([https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev))<br>
 
