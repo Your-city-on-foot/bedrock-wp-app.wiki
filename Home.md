@@ -11,9 +11,10 @@ Our local development environment is created with [**DDEV**](https://ddev.readth
 [Here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows) is step by step instruction for those options.
 Instruction for installing WSL - https://learn.microsoft.com/pl-pl/windows/wsl/install
 
-2. Configure [VS Code](https://code.visualstudio.com/) for using WSL and DDEV - in your IDE go to Extensions tab and enable those plugins:<br>
+2. Configure [VS Code](https://code.visualstudio.com/) for using WSL and DDEV - in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to install those plugins via VS Code Extensions tab):<br>
     - WSL ([https://code.visualstudio.com/docs/remote/wsl-tutorial](https://code.visualstudio.com/docs/remote/wsl-tutorial))<br>
     - DDEV ([https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev))<br>
+    - Remote SSH ([https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh))
 
 3. Go to Windows Explorer -> Ubuntu:<br>
 
