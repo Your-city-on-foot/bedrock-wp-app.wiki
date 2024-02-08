@@ -31,6 +31,8 @@ Instruction for installing WSL - https://learn.microsoft.com/pl-pl/windows/wsl/i
 
         ![image](https://github.com/Your-city-on-foot/bedrock-wp-app/assets/22479664/8c86d72b-84d5-4efc-86e8-707e7e12ed32)
 
+    - checkout to branch **dev**: `git checkout dev`
+    - double check you are on a branch **dev**: `git status`
     - in a project's root find a _.env.example_ file, copy, paste and rename it to .env and adjust some variables as follows:
         ```
            DB_NAME='db'
